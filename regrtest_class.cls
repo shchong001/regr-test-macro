@@ -2,11 +2,17 @@ VERSION 1.0 CLASS
 BEGIN
   MultiUse = -1  'True
 END
+
 Attribute VB_Name = "cRegrTest"
 Attribute VB_GlobalNameSpace = False
 Attribute VB_Creatable = False
 Attribute VB_PredeclaredId = False
 Attribute VB_Exposed = False
+Private m_wb As Workbook
+
+Private m_strEnv1 As String
+Private m_strEnv2 As String
+Private strWkDirP As String
 Private strEnvFileP(0 To 1) As String
 
 Private bytColStart As Byte
